@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Elisabeth Paysages</title>
+<meta name="description" content="Contactez Elisabeth Paysages : téléphone, email ou adresse à Vaiges (53). Devis gratuit et sans engagement.">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="logo.png" alt="Elisabeth Paysages" class="brand-logo">
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="prestations.html">Prestations</a></li>
+        <li><a href="conseil.html">Conseil</a></li>
+        <li><a href="zone-intervention.html">Zone d'intervention</a></li>
+        <li><a href="contact.html" class="nav-cta active">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="section contact">
+    <div class="container contact-inner">
+      <h2 class="section-title">Me contacter</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="contact-label">Téléphone</span>
+          <a href="tel:+33613352779">06 13 35 27 79</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <a href="mailto:elisabethpaysages@gmail.com">elisabethpaysages@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Adresse</span>
+          <span>3 rue des Lilas<br>53480 Vaiges</span>
+        </div>
+      </div>
+      <a href="mailto:elisabethpaysages@gmail.com" class="btn btn-primary">Envoyer un email</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <img src="logo.png" alt="Elisabeth Paysages" class="footer-logo">
+    <p>&copy; <span id="year"></span> Elisabeth Paysages — De la terre au balcon</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }));
+</script>
+
+</body>
+</html>

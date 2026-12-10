@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conseil &amp; coaching jardin — Elisabeth Paysages</title>
+<meta name="description" content="Accompagnement et conseil personnalisé pour penser votre extérieur, coaching jardin « Faire ensemble » — Elisabeth Paysages, Vaiges (53).">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="logo.png" alt="Elisabeth Paysages" class="brand-logo">
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="prestations.html">Prestations</a></li>
+        <li><a href="conseil.html" class="active">Conseil</a></li>
+        <li><a href="zone-intervention.html">Zone d'intervention</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="section conseil">
+    <div class="container conseil-inner">
+      <h2 class="section-title">Conseil</h2>
+      <p>Accompagnement et conseil personnalisé pour penser votre extérieur : choix des végétaux, organisation de l'espace, entretien adapté à votre jardin ou à votre balcon.</p>
+
+      <div class="coaching-box">
+        <h3>Coaching jardin &amp; accompagnement pratique — <em>« Faire ensemble »</em></h3>
+        <p>Le concept : travailler avec vous, directement dans votre jardin, pour vous montrer les bons gestes (taille des fruitiers, plantation, gestion du sol, création d'un massif), ou vous aider à réaliser vous-même votre projet.</p>
+      </div>
+
+      <p style="margin-top: 40px;"><a href="contact.html" class="btn btn-primary">Me contacter</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <img src="logo.png" alt="Elisabeth Paysages" class="footer-logo">
+    <p>&copy; <span id="year"></span> Elisabeth Paysages — De la terre au balcon</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }));
+</script>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zone d'intervention — Elisabeth Paysages</title>
+<meta name="description" content="Elisabeth Paysages intervient dans un rayon de 40 km autour de Vaiges (Mayenne) pour des jardins et extérieurs jusqu'à 150 m².">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="logo.png" alt="Elisabeth Paysages" class="brand-logo">
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="prestations.html">Prestations</a></li>
+        <li><a href="conseil.html">Conseil</a></li>
+        <li><a href="zone-intervention.html" class="active">Zone d'intervention</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="section zone">
+    <div class="container zone-inner">
+      <h2 class="section-title">Zone d'intervention</h2>
+      <p class="zone-text">J'interviens dans un rayon de <strong>40&nbsp;km autour de Vaiges</strong> (Mayenne), pour des jardins et extérieurs jusqu'à <strong>150&nbsp;m²</strong>. Pour un projet plus grand, nous l'étudierons ensemble au cas par cas.</p>
+      <p style="margin-top: 40px;"><a href="contact.html" class="btn btn-primary">Me contacter</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <img src="logo.png" alt="Elisabeth Paysages" class="footer-logo">
+    <p>&copy; <span id="year"></span> Elisabeth Paysages — De la terre au balcon</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }));
+</script>
+
+</body>
+</html>
