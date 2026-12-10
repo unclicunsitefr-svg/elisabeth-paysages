@@ -9,13 +9,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=1">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container header-inner">
-    <a href="index.html" class="brand">
+    <a href="#top" class="brand">
       <img src="logo.png" alt="Elisabeth Paysages" class="brand-logo">
     </a>
     <nav class="main-nav" aria-label="Navigation principale">
@@ -23,10 +23,10 @@
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="prestations.html">Prestations</a></li>
-        <li><a href="conseil.html">Conseil</a></li>
-        <li><a href="zone-intervention.html">Zone d'intervention</a></li>
-        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+        <li><a href="#services">Prestations</a></li>
+        <li><a href="#conseil">Conseil</a></li>
+        <li><a href="#zone">Zone d'intervention</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
       </ul>
     </nav>
   </div>
@@ -38,38 +38,95 @@
     <div class="container hero-inner">
       <img src="logo.png" alt="Elisabeth Paysages — De la terre au balcon" class="hero-logo">
       <p class="hero-tagline">Paysagiste spécialisée dans l'aménagement et l'entretien des extérieurs, du jardin au balcon. Que vous ayez un petit jardin ou un simple balcon, je conçois et réalise un aménagement adapté à votre espace — jardins nourriciers, jardins bien-être, solutions écologiques — dans le respect du végétal, pour le bien-être de mes clients.</p>
-      <a href="contact.html" class="btn btn-primary">Me contacter</a>
+      <a href="#contact" class="btn btn-primary">Me contacter</a>
     </div>
   </section>
 
-  <section class="section services">
+  <section id="services" class="section services">
     <div class="container">
-      <h2 class="section-title">Découvrir Elisabeth Paysages</h2>
+      <h2 class="section-title">Mes prestations</h2>
 
       <div class="service-grid">
 
         <article class="service-card">
           <div class="service-icon" aria-hidden="true">✂️</div>
-          <h3>Mes prestations</h3>
-          <p>Entretien, création d'extérieurs, aménagement de balcon, jardins nourriciers et bien-être.</p>
-          <p><a href="prestations.html">Voir les prestations →</a></p>
+          <h3>Entretien paysager</h3>
+          <p>Taille, tonte, entretien des ouvrages extérieurs au nettoyeur haute pression. Taille au sécateur, taille sanitaire et taille des fruitiers, réalisées dans le respect du végétal et de son cycle naturel.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">🪵</div>
+          <h3>Création d'extérieurs</h3>
+          <p>Allées et terrasses en bois, sur plot ou en matériaux (grès cérame…), aménagement de jardin, de la conception à la réalisation.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">🪴</div>
+          <h3>Aménagement de balcon</h3>
+          <p>De la terre au balcon : conception et aménagement de balcons et petits espaces extérieurs — choix des végétaux adaptés, agencement, contenants et mobilier, pour profiter pleinement d'un espace même réduit.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">🌿</div>
+          <h3>Aménagements végétalisés</h3>
+          <p>Murs végétaux, toitures végétalisées sur petite surface, bacs potagers et aromatiques.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">🥕</div>
+          <h3>Jardins nourriciers</h3>
+          <p>Conception de potagers et d'espaces pensés pour produire : légumes, fruits et aromates, dans une logique écologique et durable.</p>
         </article>
 
         <article class="service-card">
           <div class="service-icon" aria-hidden="true">🧘</div>
-          <h3>Conseil &amp; coaching jardin</h3>
-          <p>Un accompagnement personnalisé pour penser et entretenir votre extérieur.</p>
-          <p><a href="conseil.html">En savoir plus →</a></p>
-        </article>
-
-        <article class="service-card">
-          <div class="service-icon" aria-hidden="true">📍</div>
-          <h3>Zone d'intervention</h3>
-          <p>J'interviens dans un rayon de 40 km autour de Vaiges (Mayenne).</p>
-          <p><a href="zone-intervention.html">Voir la zone →</a></p>
+          <h3>Jardins bien-être</h3>
+          <p>Des ambiances apaisantes, une végétation sensorielle, un coin détente — un espace extérieur pensé pour se ressourcer.</p>
         </article>
 
       </div>
+
+      <p class="eco-note">Toutes mes réalisations privilégient des solutions écologiques : respect de la biodiversité, végétaux adaptés au sol et au climat, limitation des intrants chimiques.</p>
+    </div>
+  </section>
+
+  <section id="conseil" class="section conseil">
+    <div class="container conseil-inner">
+      <h2 class="section-title">Conseil</h2>
+      <p>Accompagnement et conseil personnalisé pour penser votre extérieur : choix des végétaux, organisation de l'espace, entretien adapté à votre jardin ou à votre balcon.</p>
+
+      <div class="coaching-box">
+        <h3>Coaching jardin &amp; accompagnement pratique — <em>« Faire ensemble »</em></h3>
+        <p>Le concept : travailler avec vous, directement dans votre jardin, pour vous montrer les bons gestes (taille des fruitiers, plantation, gestion du sol, création d'un massif), ou vous aider à réaliser vous-même votre projet.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="zone" class="section zone">
+    <div class="container zone-inner">
+      <h2 class="section-title">Zone d'intervention</h2>
+      <p class="zone-text">J'interviens dans un rayon de <strong>40&nbsp;km autour de Vaiges</strong> (Mayenne), pour des jardins et extérieurs jusqu'à <strong>150&nbsp;m²</strong>. Pour un projet plus grand, nous l'étudierons ensemble au cas par cas.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container contact-inner">
+      <h2 class="section-title">Me contacter</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="contact-label">Téléphone</span>
+          <a href="tel:+33613352779">06 13 35 27 79</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <a href="mailto:elisabethpaysages@gmail.com">elisabethpaysages@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Adresse</span>
+          <span>3 rue des Lilas<br>53480 Vaiges</span>
+        </div>
+      </div>
+      <a href="mailto:elisabethpaysages@gmail.com" class="btn btn-primary">Envoyer un email</a>
     </div>
   </section>
 
